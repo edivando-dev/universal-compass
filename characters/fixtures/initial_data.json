@@ -1,0 +1,130 @@
+[
+  {
+    "model": "characters.species", "pk": 1,
+    "fields": { "name": "Dwarf", "description": "Originating from an unknown island, the most well-known dwarves established the Tontatta Kingdom underground in Green Bit. Tiny and agile, they have a strong connection to nature.", "base_hp": 8, "special_traits": "Reduced Weapons: Dwarves can craft reduced-size versions of any weapon they have seen. However, firearms or ranged weapons have their total damage halved." }
+  },
+  {
+    "model": "characters.species", "pk": 2,
+    "fields": { "name": "Celestial", "description": "Inhabitants of the sky islands, Celestials are a distinct people characterized by small wings on their backs. They live on islands formed from dense clouds.", "base_hp": 10, "special_traits": "Cultural Heritage: A celestial knows all types of Dials and their functionalities. You start with 3 different everyday Dials and 1 combat Dial." }
+  },
+  {
+    "model": "characters.species", "pk": 3,
+    "fields": { "name": "Giant", "description": "Colossal and powerful, the homeland of most giants is Elbaf, an island with a Viking aesthetic located in the perilous Warland region. Elbaf's culture is centered on pride and battle.", "base_hp": 20, "special_traits": "Gigantic Weapons: Due to their colossal proportions, giants can only use weapons made to their size, making it impossible for other species to wield them." }
+  },
+  {
+    "model": "characters.species", "pk": 4,
+    "fields": { "name": "Human", "description": "The most numerous and diverse species, humans are spread across all islands. Human society is mostly governed by the World Government.", "base_hp": 12, "special_traits": "Natural Aptitude: You choose one skill in which you are proficient and double your proficiency bonus for it." }
+  },
+  {
+    "model": "characters.species", "pk": 5,
+    "fields": { "name": "Lunarian", "description": "An ancient and nearly extinct race, known as the 'Tribe of Gods,' Lunarians are characterized by their dark skin, white hair, black wings, and the ability to manipulate fire.", "base_hp": 16, "special_traits": "Heat: Once per turn, as a bonus action, you can add 1d10 Fire damage to an attack roll.\nFire Manipulation: While the fire on your back is active, you gain resistance to Fire damage." }
+  },
+  {
+    "model": "characters.species", "pk": 6,
+    "fields": { "name": "Half-Breed", "description": "Characters of mixed heritage, combining traits from two different species.", "base_hp": 13, "special_traits": "Two Worlds: You choose to receive one 'Ancestry' or 'Cultural Trait' feature from one of your parent species." }
+  },
+  {
+    "model": "characters.species", "pk": 7,
+    "fields": { "name": "Mink", "description": "A race of humanoids with features of furry mammals, the minks live on the island of Zou, on the back of a millennial elephant named Zunesha. They are natural-born warriors with the ability to generate electricity.", "base_hp": 14, "special_traits": "Electro: Once per turn, as a bonus action, you can add 1d10 Electric damage to an attack roll.\nSulong: By looking at the full moon, you can transform into the Sulong form, gaining a massive boost to your physical capabilities." }
+  },
+  {
+    "model": "characters.species", "pk": 8,
+    "fields": { "name": "Sea-Folk", "description": "Encompassing fish-men and merfolk, the Sea-Folk inhabit Fish-Man Island. Their history is marked by centuries of discrimination and slavery by humans.", "base_hp": 14, "special_traits": "Amphibious: You can breathe both in air and water.\nInhuman Strength: Fish-men are considered 10 times stronger than common humans." }
+  },
+  {
+    "model": "characters.combatstyle", "pk": 1,
+    "fields": { "name": "Shooter", "description": "An exceptional shooter can hit the target and cause great damage, regardless of the weapon used; a shooter's true weapons are their aim and wit.", "hit_die": "d8", "primary_attribute": "Dexterity", "proficiencies": "Equipment: Firearms, Harpoon Launcher, Bazooka, Hand Cannon, and Ship Weapons.\nTools: Lockpick Kit, Climbing Kit, First Aid Kit.\nSaving Throws: Dexterity and Wisdom.\nSkills: Choose any 3 skills." }
+  },
+  {
+    "model": "characters.combatstyle", "pk": 2,
+    "fields": { "name": "Karateka", "description": "Fish-Man Karate is a lethal martial art that masters the surrounding water, sending shockwaves that impact the water in the opponent's body.", "hit_die": "d10", "primary_attribute": "Strength", "proficiencies": "Equipment: None.\nSaving Throws: Constitution and Strength.\nSkills: Choose 2 from Acrobatics, Athletics, Performance, and Intimidation." }
+  },
+  {
+    "model": "characters.combatstyle", "pk": 3,
+    "fields": { "name": "Cyborg", "description": "A cyborg's body is an engineering marvel, but all share one need: fuel. This energy maintains their modifications, which can range from built-in weapons to adaptable limbs.", "hit_die": "d12", "primary_attribute": "Strength or Wisdom", "proficiencies": "Equipment: None.\nSaving Throws: Strength and Wisdom.\nSkills: Choose 2 from Athletics, Investigation, Sleight of Hand, and Survival." }
+  },
+  {
+    "model": "characters.combatstyle", "pk": 4,
+    "fields": { "name": "Swordsman", "description": "For a swordsman, the only reliable thing is their blade. Through relentless training, they seek to surpass themselves, eliminating weaknesses to be able to cut anything.", "hit_die": "d10", "primary_attribute": "Strength or Dexterity", "proficiencies": "Equipment: Slashing Weapons.\nSaving Throws: Dexterity and Willpower.\nSkills: Choose 2 from Athletics, Intimidation, Insight, and Perception." }
+  },
+  {
+    "model": "characters.combatstyle", "pk": 5,
+    "fields": { "name": "Fighter", "description": "Fighters are masters of hand-to-hand combat, combining brute force with technique to dominate their opponents.", "hit_die": "d12", "primary_attribute": "Strength", "proficiencies": "Equipment: None.\nSaving Throws: Strength and Constitution.\nSkills: Choose 2 from Athletics, Acrobatics, Intimidation, and Survival." }
+  },
+  {
+    "model": "characters.combatstyle", "pk": 6,
+    "fields": { "name": "Ninja", "description": "Ninjas are silent and deadly assassins, masters of infiltration and stealth. They use their agility and knowledge of vital points to eliminate targets without being noticed.", "hit_die": "d8", "primary_attribute": "Dexterity", "proficiencies": "Equipment: Dagger, Kunai, Katana, and Shuriken.\nSaving Throws: Dexterity and Willpower.\nSkills: Choose 3 from Acrobatics, Performance, Deception, Stealth, and Sleight of Hand." }
+  },
+  {
+    "model": "characters.combatstyle", "pk": 7,
+    "fields": { "name": "Okama Kenpo", "description": "Okama Kenpo is a fighting style that blends the grace and lightness of ballet with the destructive force of karate.", "hit_die": "d10", "primary_attribute": "Strength or Presence", "proficiencies": "Equipment: Martial Weapons.\nSaving Throws: Dexterity and Presence.\nSkills: Choose 3 from Acrobatics, Athletics, Performance, Deception, Intimidation, Insight, and Provocation." }
+  },
+  {
+    "model": "characters.combatstyle", "pk": 8,
+    "fields": { "name": "Rokushiki", "description": "Rokushiki is a martial art that turns the body into a weapon, granting the strength of 100 men to its master. It consists of six main techniques.", "hit_die": "d10", "primary_attribute": "Strength or Dexterity", "proficiencies": "Equipment: None.\nSaving Throws: Strength and Dexterity.\nSkills: Choose 3 from Acrobatics, Athletics, Deception, Stealth, Insight, Investigation, and Perception." }
+  },
+  {
+    "model": "characters.profession", "pk": 1,
+    "fields": { "name": "Trainer", "description": "Specializes in training and bonding with animals.", "special_skill": "Animal Handling", "job_knowledge": "Train Animals: Attempt to train a wild animal.\nBonded Animal: Form a deep bond with an animal companion that evolves with you." }
+  },
+  {
+    "model": "characters.profession", "pk": 2,
+    "fields": { "name": "Archaeologist", "description": "Specializes in ancient history, artifacts, and lost languages.", "special_skill": "Lost History", "job_knowledge": "Identify Devil Fruit: Attempt to identify the power of a Devil Fruit.\nFind Treasure: Discover secret passages and treasures in ruins." }
+  },
+  {
+    "model": "characters.profession", "pk": 3,
+    "fields": { "name": "Bounty Hunter", "description": "Tracks down criminals for rewards.", "special_skill": "Hunting", "job_knowledge": "Underground Contracts: Access contacts to negotiate bounties.\nMarked Target: Gain advantage to track and hide from a specific target." }
+  },
+  {
+    "model": "characters.profession", "pk": 4,
+    "fields": { "name": "Shipwright", "description": "Builds and repairs ships and wooden structures.", "special_skill": "Carpentry", "job_knowledge": "Repair Ship: Restore a ship's Hit Points.\nQuick Construction: Build simple structures quickly." }
+  },
+  {
+    "model": "characters.profession", "pk": 5,
+    "fields": { "name": "Cook", "description": "Creates meals that provide special effects and boosts to the crew.", "special_skill": "Gastronomy", "job_knowledge": "Chef's Meal: Grant daily benefits to companions like enhanced HP or PP recovery.\nSpecial Dish: Provide an instant in-combat benefit." }
+  },
+  {
+    "model": "characters.profession", "pk": 6,
+    "fields": { "name": "Doctor", "description": "Treats wounds, diseases, and creates remedies.", "special_skill": "Medicine", "job_knowledge": "Analyze Diseases and Poisons: Create cures and antidotes.\nTreat Wounds: Restore a creature's Hit Points." }
+  },
+  {
+    "model": "characters.profession", "pk": 7,
+    "fields": { "name": "Musician", "description": "Plays music that can captivate audiences and create various effects.", "special_skill": "Musical Performance", "job_knowledge": "Special Songs: Play songs that cause effects like confusion or irresistible dancing.\nAudience: Accumulate 'Audience Points' to spend on powerful songs." }
+  },
+  {
+    "model": "characters.profession", "pk": 8,
+    "fields": { "name": "Navigator", "description": "Charts routes, predicts weather, and navigates the treacherous seas.", "special_skill": "Navigation", "job_knowledge": "Navigate High Seas: Make Navigation Tests during voyages.\nCreate Map: Draw maps of visited regions to ensure successful navigation." }
+  },
+  {
+    "model": "characters.background", "pk": 1,
+    "fields": { "name": "Criminal", "skill_proficiencies": "Deception, Stealth", "attribute_increase": "Dexterity", "special_feature": "Contacts: You have a reliable and trustworthy contact who acts as your liaison to a network of other criminals." }
+  },
+  {
+    "model": "characters.background", "pk": 2,
+    "fields": { "name": "Entertainer", "skill_proficiencies": "Acrobatics, Performance", "attribute_increase": "Presence", "special_feature": "Rock Star: You can always find a place to perform, usually in an inn or tavern." }
+  },
+  {
+    "model": "characters.background", "pk": 3,
+    "fields": { "name": "Marine", "skill_proficiencies": "Athletics, Investigation", "attribute_increase": "Strength", "special_feature": "Carte Blanche: You can try to use your former affiliation to get marines to turn a blind eye to your crimes." }
+  },
+  {
+    "model": "characters.background", "pk": 4,
+    "fields": { "name": "Noble", "skill_proficiencies": "History, Persuasion", "attribute_increase": "Wisdom", "special_feature": "Position of Privilege: You can use your influence to gain favors from high society." }
+  },
+  {
+    "model": "characters.quirk", "pk": 1,
+    "fields": { "name": "Natural Beauty", "description": "Reduces severe prejudice to mediocre, and mediocre to feeble." }
+  },
+  {
+    "model": "characters.quirk", "pk": 2,
+    "fields": { "name": "Perfect Physique", "description": "Your short rest has a minimum duration of 15 minutes." }
+  },
+  {
+    "model": "characters.flaw", "pk": 1,
+    "fields": { "name": "Gambling Debt", "description": "You owe money to powerful people who might send collectors at any time." }
+  },
+  {
+    "model": "characters.flaw", "pk": 2,
+    "fields": { "name": "Bad Sense of Direction", "description": "Whenever you move outside of combat, roll a d6. On a result of 3 or less, you get lost." }
+  }
+]
